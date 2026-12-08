@@ -1,0 +1,47 @@
+Start in this same folder, F:\Trade, in Agent mode. You do not need to paste the original long prompt again. SPEC.md and TASKS.md are the instructions.
+
+Do one phase per chat. At the end of each phase, tell the agent to tick the finished items in TASKS.md. The next chat reads that file and continues from the first unfinished phase.
+
+Install these before the first build chat, or let that chat stop and tell you the install step if one is missing:
+
+Docker Desktop (WSL2)
+Git
+Node.js 22 LTS
+Eclipse Temurin JDK 21
+Python 3.12
+What to send each time
+Chat 1 — Phase 1, Setup
+
+
+Implement Phase 1 from TASKS.md. Follow SPEC.md. Do not start Phase 2.
+Use only the tools listed in SPEC.md. Create the project skeleton, Docker Compose, health checks, and the Windows start/stop/backup scripts. When the Phase 1 exit check passes, mark those tasks complete in TASKS.md and stop.
+Chat 2 — Phase 2, market and research data
+
+
+Phase 1 is complete. Implement Phase 2 from TASKS.md. Follow SPEC.md. Do not start Phase 3.
+Build the database, NSE/BSE directory, demo fixtures, and file importers. When the Phase 2 exit check passes, mark those tasks complete in TASKS.md and stop.
+Chat 3 — Phase 3, forecasts and paper trading
+
+
+Phases 1 and 2 are complete. Implement Phase 3 from TASKS.md. Follow SPEC.md. Do not start Phase 4.
+Build costs, forecasts, trade plans, and paper trading. When the Phase 3 exit check passes, mark those tasks complete in TASKS.md and stop.
+Chat 4 — Phase 4, screens
+
+
+Phases 1 to 3 are complete. Implement Phase 4 from TASKS.md. Follow SPEC.md. Do not start Phase 5.
+Build the screens in SPEC.md and check the main path in the browser. When the Phase 4 exit check passes, mark those tasks complete in TASKS.md and stop.
+Chat 5 — Phase 5, schedule and validation
+
+
+Phases 1 to 4 are complete. Implement Phase 5 from TASKS.md. Follow SPEC.md. Do not start Phase 6.
+Add the daily jobs, recovery after shutdown, and backtests. When the Phase 5 exit check passes, mark those tasks complete in TASKS.md and stop.
+Chat 6 — Phase 6, acceptance
+
+
+Phases 1 to 5 are complete. Implement Phase 6 from TASKS.md. Follow SPEC.md.
+Run the acceptance checks, update the docs, and list what works, what is blocked, and what is incomplete.
+If a chat stops midway, reopen F:\Trade and send:
+
+
+Continue the unfinished phase in TASKS.md. Follow SPEC.md. Finish that phase only, then update the checkboxes.
+Phase 1 is the local skeleton only: Compose, health checks, and the Windows scripts. I’ll follow SPEC.md and stop before any Phase 2 data model work.

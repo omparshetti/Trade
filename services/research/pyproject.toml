@@ -1,0 +1,22 @@
+[project]
+name = "equitydesk-research"
+version = "0.1.0"
+description = "Features, baselines, models, and backtests for Equity Desk."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi==0.165.2",
+  "uvicorn==0.56.0",
+  "pandas==3.1.2",
+  "numpy==2.5.5",
+  "scikit-learn==1.9.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["research*"]
